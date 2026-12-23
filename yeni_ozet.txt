@@ -1,0 +1,35 @@
+En Iyi Model: HistGradientBoosting
+Top-20 Oznitelik: ['min_seg_size_forward', 'Init_Win_bytes_forward', 'Fwd IAT Std', 'Fwd IAT Max', 'Flow IAT Max', 'ACK Flag Count', 'Average Packet Size', 'PSH Flag Count', 'Bwd Packet Length Mean', 'Idle Mean', 'Bwd Packet Length Max', 'Flow Duration', 'Packet Length Mean', 'Flow IAT Mean', 'Idle Max', 'Flow IAT Std', 'Max Packet Length', 'Bwd Packet Length Std', 'Fwd IAT Total', 'Packet Length Std']
+
+               Model  Accuracy  Precision_Macro  Recall_Macro  F1_Macro  ROC_AUC  Train_Time_s  Latency_ms_1000
+HistGradientBoosting     99.72            99.66         99.65     99.66    99.98         3.836           31.378
+            LightGBM     99.70            99.60         99.63     99.62    99.99        10.819           52.966
+       Random Forest     99.62            99.56         99.56     99.56    99.96        11.841           68.856
+         Extra Trees     99.53            99.45         99.47     99.46    99.92         6.424           81.424
+       Decision Tree     99.53            99.40         99.45     99.43    99.68         0.656            0.443
+           KNN (k=5)     98.97            98.99         98.97     98.98    99.83         0.004          267.838
+    MLP (Neural Net)     96.14            96.50         96.35     96.39    99.85        10.350            1.914
+          Linear SVM     90.86            90.55         90.63     90.51    98.89        22.039            7.299
+
+                  precision    recall  f1-score   support
+
+          BENIGN     0.9960    0.9980    0.9970      2000
+            DDoS     0.9995    0.9985    0.9990      2000
+   DoS GoldenEye     0.9980    0.9990    0.9985      2000
+        DoS Hulk     0.9995    0.9985    0.9990      2000
+DoS Slowhttptest     0.9924    0.9924    0.9924      1046
+   DoS slowloris     0.9944    0.9926    0.9935      1077
+
+        accuracy                         0.9972     10123
+       macro avg     0.9966    0.9965    0.9966     10123
+    weighted avg     0.9972    0.9972    0.9972     10123
+
+
+ Threshold  Attack_Block_Rate  False_Block_Rate
+      0.50              99.90              0.20
+      0.60              99.86              0.20
+      0.70              99.85              0.20
+      0.80              99.84              0.15
+      0.90              99.79              0.05
+      0.95              99.66              0.05
+      0.98              99.51              0.05
